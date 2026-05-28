@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+food_env/
+
+# Database
+users.db
+
+# ML Models & Dataset Files
+Food100_Final.h5
+food_nutrition.xlsx
+calories.xlsx
+label.pkl
+labels.pkl
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# OS Files
+.DS_Store
+Thumbs.db
