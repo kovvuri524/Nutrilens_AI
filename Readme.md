@@ -52,8 +52,8 @@ AI_food_project/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI_food_project.git
-cd AI_food_project
+git clone https://github.com/kovvuri524/Nutrilens_AI.git
+cd Nutrilens_AI
 ```
 
 ### 2️⃣ Create Virtual Environment
